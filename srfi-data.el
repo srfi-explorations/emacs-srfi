@@ -576,7 +576,7 @@
    ;; SRFI 281:
    nil draft "Bytevector Utilities"
    ;; SRFI 282:
-   nil draft "Additional R7RS (Type) Predicates"
+   2026 final "Additional R7RS (Type) Predicates"
    ;; SRFI 283:
    nil draft "(Type-)Check Introspection"
    ;; SRFI 284:
@@ -654,12 +654,12 @@
     ("Parameters"
      39 139)
     ("Pattern Matching"
-     16 200 201 202 204 241 257 262)
+     16 200 201 202 204 239 241 257 262)
     ("R6RS process"
      75 76 77 83 93)
     ("R7RS Large"
-     1 14 41 101 111 113 115 116 117 124 125 127 132 133 134 135
-     141 143 144 146 151 158 159 160)
+     1 14 41 101 111 113 115 117 124 125 132 133 134 141 143 144
+     146 151 158 159 160)
     ("R7RS Large: Red Edition"
      1 14 41 101 111 113 116 117 121 124 125 127 132 133 134 135)
     ("R7RS Large: Tangerine Edition"
