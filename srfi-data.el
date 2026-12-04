@@ -544,7 +544,7 @@
    ;; SRFI 265:
    2026 final "The CFG Language"
    ;; SRFI 266:
-   nil draft "The expr syntax"
+   2026 final "The expr syntax"
    ;; SRFI 267:
    2026 final "Raw String Syntax"
    ;; SRFI 268:
